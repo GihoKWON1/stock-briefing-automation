@@ -1,0 +1,23 @@
+# 인증정보
+.env
+.env.*
+!.env.example
+*appkey*
+*secretkey*
+credentials*.json
+*token*
+
+# 수집 결과와 개인 목록
+결과값/
+관심종목/
+*.csv
+*.xlsx
+*.numbers
+logs/
+
+# 실행 환경
+venv*/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

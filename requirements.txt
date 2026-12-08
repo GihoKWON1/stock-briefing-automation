@@ -1,0 +1,8 @@
+kiwoom-client[pandas]
+python-dotenv
+openpyxl
+requests
+lxml
+pandas
+gspread
+google-auth
